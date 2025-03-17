@@ -9,6 +9,7 @@ Common issues, that you may encounter are listed here, a fix, if available, will
   - [Cannot open virtual console 2](#cannot-open-virtual-console-2)
   - [Cannot open display, Xinit failing, ...](#cannot-open-display-xinit-failing-)
   - [Touchscreen is rotated (Adafruit displays)](#touchscreen-is-rotated-adafruit-displays)
+  - [Touchscreen is not responding](#touchscreen-is-not-responding)
 - [Setup](#setup)
   - [Host and Port](#host-and-port)
   - [OctoDash can't connect to Octoprint (0 unknown)](#octodash-cant-connect-to-octoprint-0-unknown)
@@ -69,6 +70,13 @@ Your touchscreen is flipped around 90° even though you set it up correctly duri
 
 #### Fix
 Install lightdm through apt, run the installer script again, and then remove lightdm. Reboot. Thanks to [@KTheMan](https://github.com/KTheMan)
+
+### Touchscreen is not responding
+#### Problem
+Your touchscreen will not respond, whether in OctoPrint or in a desktop environment. This is especially true when using Debian 11+ (Bullseye) / OctoPi 1.0.0+.
+
+#### Fix
+Edit your `/boot/config.txt` file and change `dtoverlay=vc4-kms-v3d` to `dtoverlay=vc4-fkms-v3d`.
 
 ## Setup
 Any errors, that you may encounter during the setup of OctoDash.
