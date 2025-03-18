@@ -73,10 +73,12 @@ Install lightdm through apt, run the installer script again, and then remove lig
 
 ### Touchscreen is not responding
 #### Problem
-Your touchscreen will not respond, whether in OctoPrint or in a desktop environment. This is especially true when using Debian 11+ (Bullseye) / OctoPi 1.0.0+.
+Your touchscreen will not respond, whether in OctoPrint or in a desktop environment. This is especially true when using Debian 11+ (Bullseye) / OctoPi 1.0.0+ and a Raspberry 7” Touchscreen.
 
 #### Fix
 Edit your `/boot/config.txt` file and change `dtoverlay=vc4-kms-v3d` to `dtoverlay=vc4-fkms-v3d`.
+
+Different touchscreens may have different solutions. This section will be updated as needed.
 
 ## Setup
 Any errors, that you may encounter during the setup of OctoDash.
