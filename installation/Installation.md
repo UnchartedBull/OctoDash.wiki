@@ -21,9 +21,9 @@ You need to manually install the DisplayLayerProgress Plugin by OllisGit via the
 
   `sudo apt install libgtk-3-0 libnotify4 libnss3 libxss1 libxtst6 xdg-utils libatspi2.0-0 libuuid1 libappindicator3-1 libsecret-1-0 gir1.2-gnomekeyring-1.0`
 
-- Download the latest release _Check for newer version and replace v2.0.0 with the latest version (Releases)_
+- Download the latest release
 
-  `wget -O octodash.deb https://github.com/UnchartedBull/OctoDash/releases/download/v2.0.0/octodash_2.0.0_armv7l.deb`
+  `wget -O octodash.deb $(curl -s "https://api.github.com/repos/UnchartedBull/OctoDash/releases/latest" | grep "browser_download_url.*armv7l.deb" | cut -d '"' -f 4)`
 
 - Install the app
 
