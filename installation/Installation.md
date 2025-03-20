@@ -13,7 +13,7 @@ If you have questions during the initial setup - please consult the [setup guide
 
 ## Manual Installation
 
-You need to manually install the DisplayLayerProgress Plugin by OllisGit via the OctoPrint UI to enable the full functionality of OctoDash. You can also install other, optional plugins listed [here](./Plugins).
+You need to manually install either the OctoDash Companion Plugin by jneilliii or the DisplayLayerProgress Plugin by OllisGit via the OctoPrint UI to enable the full functionality of OctoDash. You can also install other, optional plugins listed [here](./Plugins).
 
 ### Download and Install OctoDash
 
