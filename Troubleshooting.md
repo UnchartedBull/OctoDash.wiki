@@ -8,8 +8,8 @@ Common issues, that you may encounter are listed here, a fix, if available, will
   - [not starting automatically](#not-starting-automatically)
   - [Cannot open virtual console 2](#cannot-open-virtual-console-2)
   - [Cannot open display, Xinit failing, ...](#cannot-open-display-xinit-failing-)
-  - [Touchscreen is rotated (Adafruit displays)](#touchscreen-is-rotated-adafruit-displays)
   - [Touchscreen is not responding](#touchscreen-is-not-responding)
+  - [Touchscreen is rotated (Adafruit displays)](#touchscreen-is-rotated-adafruit-displays)
 - [Setup](#setup)
   - [Host and Port](#host-and-port)
   - [OctoDash can't connect to Octoprint (0 unknown)](#octodash-cant-connect-to-octoprint-0-unknown)
@@ -64,16 +64,9 @@ If you are sure, that you have the correct drivers installed here are some other
 - Allow any user to use xinit: [Stackexchange](https://unix.stackexchange.com/questions/478742/error-when-trying-to-use-xorg-only-console-users-are-allowed-to-run-the-x-serve/529945#529945)
 - Install Desktop Environment: `sudo /home/pi/scripts/install-desktop`
 
-### Touchscreen is rotated (Adafruit displays)
-#### Problem
-Your touchscreen is flipped around 90° even though you set it up correctly during the installation. `ts_calibration` and `ts_test` also have the correct orientation, but OctoDash doesn't.
-
-#### Fix
-Install lightdm through apt, run the installer script again, and then remove lightdm. Reboot. Thanks to [@KTheMan](https://github.com/KTheMan)
-
 ### Touchscreen is not responding
 #### Problem
-Your touchscreen will not respond, whether in OctoPrint or in a desktop environment.
+Your touchscreen is not responding whatsoever, regardless of whether OctoDash is running.
 
 #### Fix
 First, check to make sure that your connections are good. This is always the best first step.
@@ -84,6 +77,13 @@ If the connections are good, try the following:
   - Edit your `/boot/config.txt` file and change `dtoverlay=vc4-kms-v3d` to `dtoverlay=vc4-fkms-v3d`.
 
 Every touchscreen and distro has a different solution to resolve the issue. If your distro and/or touchscreen is not listed, please search for your hardware configuration online to find a solution.
+
+### Touchscreen is rotated (Adafruit displays)
+#### Problem
+Your touchscreen is flipped around 90° even though you set it up correctly during the installation. `ts_calibration` and `ts_test` also have the correct orientation, but OctoDash doesn't.
+
+#### Fix
+Install lightdm through apt, run the installer script again, and then remove lightdm. Reboot. Thanks to [@KTheMan](https://github.com/KTheMan)
 
 ## Setup
 Any errors, that you may encounter during the setup of OctoDash.
