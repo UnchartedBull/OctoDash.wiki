@@ -13,7 +13,7 @@ If you have questions during the initial setup - please consult the [setup guide
 
 ## Manual Installation
 
-You need to manually install either the OctoDash Companion Plugin by jneilliii or the DisplayLayerProgress Plugin by OllisGit via the OctoPrint UI to enable the full functionality of OctoDash. You can also install other, optional plugins listed [here](./Plugins).
+You need to install the DisplayLayerProgress Plugin by OllisGit via the OctoPrint UI to enable the full functionality of OctoDash. You can also install other, optional plugins listed [here](./Plugins).
 
 ### Download and Install OctoDash
 
@@ -55,7 +55,7 @@ This is a minimal install to just display OctoDash on Raspbian LITE. It keeps th
       xset -dpms
 
       ratpoison&
-      octodash
+      octodash --no-sandbox
   ```
 
 - make the file executable
