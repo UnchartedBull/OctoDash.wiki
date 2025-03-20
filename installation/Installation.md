@@ -1,4 +1,4 @@
-You can install OctoDash [automatically](#automatic-installation) with the provided script or [manually](#manual-installation), if you don't trust the script [source here](https://github.com/UnchartedBull/OctoDash/blob/main/scripts/install.sh). If your setup differs from the normal Raspbian / OctoPi Installation it is preferred to do the manual installation.
+You can install OctoDash [automatically](#automatic-installation) with the provided script or [manually](#manual-installation) if you prefer a more custom setup.
 
 ## Automatic Installation
 
@@ -7,11 +7,12 @@ The automatic installation is as simple as pasting the following line into the s
 ```bash
 bash <(wget -qO- https://github.com/UnchartedBull/OctoDash/raw/main/scripts/install.sh)
 ```
-
-TODO
-If you have questions during the initial setup - please consult the [setup guide](./Setup-&-Settings).
+If you have questions during the initial setup, please consult the [setup guide](./Setup-&-Settings).
 
 ## Manual Installation
+
+> [!WARNING]
+> We strongly recommend using the automatic installation script instead of manual installation.
 
 You need to install the DisplayLayerProgress Plugin by OllisGit via the OctoPrint UI to enable the full functionality of OctoDash. You can also install other, optional plugins listed [here](./Plugins).
 
