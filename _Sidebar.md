@@ -6,7 +6,7 @@
 - [Installation](./Installation)
   - [Setup](./Setup)
 - [Update](./Update)
-  - [Rollback](./Rollback)
+  - [Rollback](./Update#manual-update--rollback)
 - [Removal](./Removal)
 - [System Requirements](./System-Requirements)
   - [Recommended Screens](./Recommended-Screens)
