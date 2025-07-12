@@ -31,7 +31,7 @@ pi ALL=NOPASSWD: /home/pi/scripts/update-octodash
 
 - In-App update should work now (once a new version is available)
 
-## Update via CComm
+## Update via Command
 
 The source for the script can be found [here](https://github.com/UnchartedBull/OctoDash/blob/main/scripts/update.sh)
 
@@ -39,6 +39,14 @@ The source for the script can be found [here](https://github.com/UnchartedBull/O
 wget -qO- https://github.com/UnchartedBull/OctoDash/raw/main/scripts/update.sh | bash
 ```
 
-## Manual Update
+## Manual Update / Rollback
 
-Please view the instructions for [rolling back OctoDash](./Rollback).
+If the update script isn't working for you, or if you need to install a specific version of OctoDash, you can run the following commands:
+
+```sh
+version="2.4.0"
+wget -O octodash.deb https://github.com/UnchartedBull/OctoDash/releases/download/v$version/octodash_$version_$(dpkg --print-architecture).deb
+sudo dpkg -i octodash.deb
+```
+
+Replace the `version` variable with the desired OctoDash version you wish to install.  Then, restart OctoDash (or reboot the system)!
